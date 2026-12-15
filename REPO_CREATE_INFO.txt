@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-collageneer-regulatory-inici-trust-study
+Description (317/350 chars): RIMAN Skincare & RIMAN R&D Ontology Collageneer (patented ingredient) (Chile): Clinical & Microclimate Evaluation of Patented Collageneer Formulations in the Chilean Market... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-collageneer-regulatory-inici-trust-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-collageneer-regulatory-inici-trust-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-collageneer-regulatory-inici-trust-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-collageneer-regulatory-inici-trust-study/
